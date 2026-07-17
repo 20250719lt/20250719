@@ -8,6 +8,10 @@ int main(void){
 
 
 	printf("333\n");
+
+	ptintf("这是一个code.c文件\n");
+
+	printf("0717\n");
 	return 0;
 
 
