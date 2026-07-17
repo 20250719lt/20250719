@@ -3,7 +3,11 @@
 
 int main(void){
 
-	printf("upload code.c");
+	printf("11111\n");
+	printf("22222222\n");
+
+
+	printf("333\n");
 	return 0;
 
 
